@@ -1,0 +1,49 @@
+:root {
+    --gray1: #101010;
+    --gray2: #1E1E1E;
+    --gray3: #2C2C2C;
+    --gray4: #3A3A3A;
+    --gray5: #4A4A4A;
+
+    --tealDark: #1ea4d7;
+    --tealLight: #002e41;
+}
+
+body {
+    background: url(./assets/bg_dark.jpg);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+header {
+    background-color: var(--gray2);
+    box-shadow: 0 -10px 20px 20px var(--tealDark);
+}
+
+header .logo {
+    background: url(./assets/icon_light.png);
+}
+
+header .wrapper .p1 {
+    color: #ffffff;
+}
+
+header .wrapper .p2 {
+    color: #c9c9c9;
+}
+
+header .links a {
+    color: #ffffff;
+    background: var(--gray2);
+}
+
+header .links a:hover {
+    background: #ffffff;
+    color: #000000;
+    box-shadow: 0 2px 10px #ffffff;
+}
+
+.main {
+    color: #ffffff;
+}
